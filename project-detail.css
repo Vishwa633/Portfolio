@@ -37,6 +37,12 @@ h1 { font-size: clamp(32px, 4.6vw, 58px); line-height: 1.13; letter-spacing: -.0
 .gallery-arrow.previous { left: 18px; }
 .gallery-arrow.next { right: 18px; }
 .gallery-arrow:disabled { opacity: .3; cursor: default; }
+@media (hover: hover) and (pointer: fine) {
+ .gallery-stage > .gallery-arrow, .fullscreen-stage > .gallery-arrow { opacity: 0; visibility: hidden; pointer-events: none; }
+ .gallery-stage:hover > .gallery-arrow, .gallery-stage:focus-within > .gallery-arrow,
+ .fullscreen-stage:hover > .gallery-arrow, .fullscreen-stage:focus-within > .gallery-arrow { opacity: 1; visibility: visible; pointer-events: auto; }
+ .gallery-stage > .gallery-arrow:disabled, .fullscreen-stage > .gallery-arrow:disabled { opacity: 0; visibility: hidden; }
+}
 .expand-button { position: absolute; right: 18px; bottom: 16px; min-width: 44px; min-height: 44px; color: #fff; background: #0a0814d9; border: 1px solid #ffffff38; border-radius: 10px; font-size: 26px; }
 .expand-button:hover { color: rgb(var(--accent)); }
 .image-error { position: absolute; max-width: 65%; padding: 20px; text-align: center; background: #100d18; border-radius: 12px; font-size: 14px; color: var(--muted); }

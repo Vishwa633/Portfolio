@@ -47,7 +47,11 @@
         el(elementId).href = `project.html?project=${encodeURIComponent(adjacent.id)}`;
         el(elementId).querySelector('strong').textContent = adjacent.title;
     }
-    const slides = project.gallery || [];
+    const galleryImages = project.gallery || [];
+    const imageUrl = src => new URL(src, document.baseURI).href;
+    const slides = project.cover
+        ? [project.cover, ...galleryImages.filter(slide => imageUrl(slide.src) !== imageUrl(project.cover.src))]
+        : galleryImages;
     const gallery = el('project-gallery');
     if (slides.length) {
         el('detail-hero').classList.add('has-gallery');

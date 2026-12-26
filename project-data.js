@@ -210,7 +210,12 @@ window.PORTFOLIO_PROJECTS = [
         "title": "Design preview",
         "caption": "The Smart Solar project artwork supplied for the portfolio cover."
       }
-    ]
+    ],
+    "cover": {
+      "src": "assets/smart-solar-cover.jpg",
+      "title": "Smart Solar · Project cover",
+      "caption": "Solar planning and grid compliance platform."
+    }
   },
   {
     "id": "dental",
@@ -249,7 +254,12 @@ window.PORTFOLIO_PROJECTS = [
         "title": "SmileCare · Homepage",
         "caption": "The public landing page for the dental management application."
       }
-    ]
+    ],
+    "cover": {
+      "src": "assets/smilecare-cover.jpg",
+      "title": "SmileCare · Project cover",
+      "caption": "Dental clinic management platform."
+    }
   },
   {
     "id": "agrolink",
