@@ -33,7 +33,28 @@ window.PORTFOLIO_PROJECTS = [
       "Answer adaptive questions using text or a reviewed voice transcript.",
       "Review strengths and improvements, save the session, or finish with a debrief."
     ],
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "assets/projects/interviewloop-home.png",
+        "title": "Homepage",
+        "caption": "Personalized interview practice with voice, project context, and session memory."
+      },
+      {
+        "src": "assets/projects/interviewloop-about.png",
+        "title": "About InterviewLoop",
+        "caption": "The platform’s purpose and the skills candidates can practise."
+      },
+      {
+        "src": "assets/projects/interviewloop-guide.png",
+        "title": "How to use InterviewLoop",
+        "caption": "The steps for choosing a role, adding experience, answering questions, and reviewing feedback."
+      },
+      {
+        "src": "assets/projects/interviewloop-setup.png",
+        "title": "Interview setup",
+        "caption": "Configure a practice session using a CV, GitHub profile, and job description."
+      }
+    ],
     "cover": {
       "src": "assets/interviewloop-cover.jpg",
       "title": "InterviewLoop · Project cover",
