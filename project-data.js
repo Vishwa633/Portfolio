@@ -78,7 +78,12 @@ window.PORTFOLIO_PROJECTS = [
         "title": "Account access",
         "caption": "The sign-in interface for sharing food and making reservations."
       }
-    ]
+    ],
+    "cover": {
+      "src": "assets/sharebite-cover.jpg",
+      "title": "ShareBite LK · Project cover",
+      "caption": "Surplus-food sharing for Sri Lankan communities."
+    }
   },
   {
     "id": "churn",
