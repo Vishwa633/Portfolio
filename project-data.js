@@ -69,14 +69,39 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "gallery": [
       {
-        "src": "assets/projects/sharebite-home.jpg",
+        "src": "assets/projects/sharebite-home.png",
         "title": "Homepage",
-        "caption": "The public landing page introduces surplus-food sharing and collection."
+        "caption": "The main landing page introduces surplus-food sharing and nearby collection."
       },
       {
-        "src": "assets/projects/sharebite-login.jpg",
-        "title": "Account access",
-        "caption": "The sign-in interface for sharing food and making reservations."
+        "src": "assets/projects/sharebite-community.png",
+        "title": "Community connections",
+        "caption": "Food businesses, local recipients, and direct collection in one community."
+      },
+      {
+        "src": "assets/projects/sharebite-about.png",
+        "title": "About ShareBite",
+        "caption": "The platform’s purpose: reducing food waste and improving local access."
+      },
+      {
+        "src": "assets/projects/sharebite-safety.png",
+        "title": "Sharing approach & food safety",
+        "caption": "How timely local sharing works, with food-safety guidance."
+      },
+      {
+        "src": "assets/projects/sharebite-login.png",
+        "title": "Login",
+        "caption": "Account access for sharing food and reserving listings."
+      },
+      {
+        "src": "assets/projects/sharebite-register.png",
+        "title": "Registration",
+        "caption": "Create an account and choose a district to join the community."
+      },
+      {
+        "src": "assets/projects/sharebite-assistant.png",
+        "title": "ShareBite Assistant",
+        "caption": "The AI assistant interface for food sharing and reservation questions."
       }
     ],
     "cover": {
