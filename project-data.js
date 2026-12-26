@@ -196,16 +196,6 @@ window.PORTFOLIO_PROJECTS = [
         "caption": "Newsletter signup and the site’s contact and navigation footer."
       },
       {
-        "src": "assets/projects/solar-login.png",
-        "title": "Account · Login",
-        "caption": "The Smart Solar sign-in page with account recovery and registration links."
-      },
-      {
-        "src": "assets/projects/solar-register.png",
-        "title": "Account · Registration",
-        "caption": "The homeowner registration screen for starting a solar project."
-      },
-      {
         "src": "assets/projects/../smart-solar-cover.jpg",
         "title": "Design preview",
         "caption": "The Smart Solar project artwork supplied for the portfolio cover."
