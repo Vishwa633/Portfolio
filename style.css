@@ -1132,7 +1132,7 @@ main{
 }
 
 /* Featured cards match the accent of their timeline entries. */
-#project-interviewloop { --project-accent: 190, 242, 100; --project-accent-dark: #3f6212; }
+#project-interviewloop { --project-accent: 216, 195, 165; --project-accent-dark: #80684b; }
 #project-churn { --project-accent: 96, 165, 250; --project-accent-dark: #1d4ed8; }
 :is(#project-solar, #project-sharebite) { --project-accent: 251, 146, 60; --project-accent-dark: #c2410c; }
 
@@ -1179,7 +1179,7 @@ main{
 }
 
 /* Distinct accents for the latest timeline projects. */
-.timeline-item:has(#timeline-interviewloop) { --timeline-accent: 190, 242, 100; }
+.timeline-item:has(#timeline-interviewloop) { --timeline-accent: 216, 195, 165; }
 .timeline-item:has(#timeline-churn) { --timeline-accent: 96, 165, 250; }
 .timeline-item:has(:is(#timeline-solar, #timeline-sharebite)) { --timeline-accent: 251, 146, 60; }
 
