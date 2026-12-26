@@ -33,7 +33,12 @@ window.PORTFOLIO_PROJECTS = [
       "Answer adaptive questions using text or a reviewed voice transcript.",
       "Review strengths and improvements, save the session, or finish with a debrief."
     ],
-    "gallery": []
+    "gallery": [],
+    "cover": {
+      "src": "assets/interviewloop-cover.jpg",
+      "title": "InterviewLoop · Project cover",
+      "caption": "Personalized AI interview practice with project context and voice support."
+    }
   },
   {
     "id": "sharebite",
