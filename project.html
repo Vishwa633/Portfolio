@@ -6,9 +6,9 @@
     <meta name="description" content="Explore Vishwa Nethsara's software projects, interfaces, features, and technology stacks.">
     <title>Project details | Vishwa Nethsara</title>
     <link rel="icon" href="assets/vlogo.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="project-detail.css?v=20261226-details-1">
+    <link rel="stylesheet" href="project-detail.css?v=20261226-details-side-gallery">
     <script src="project-data.js?v=20261226-details-1" defer></script>
-    <script src="project-detail.js?v=20261226-details-1" defer></script>
+    <script src="project-detail.js?v=20261226-details-side-gallery" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#project-content">Skip to project</a>
@@ -19,6 +19,7 @@
     <main id="project-content" class="detail-shell">
         <p id="page-status" role="status">Loading project…</p>
         <article id="project-article" hidden>
+            <div class="detail-hero" id="detail-hero">
             <div class="detail-intro">
                 <p class="eyebrow" id="project-category"></p>
                 <h1 id="project-title"></h1>
@@ -37,6 +38,7 @@
                 <div class="gallery-caption" aria-live="polite" aria-atomic="true"><strong id="gallery-title"></strong><p id="gallery-caption"></p></div>
                 <div id="gallery-thumbnails" class="gallery-thumbnails" role="group" aria-label="Choose a screenshot"></div>
             </section>
+            </div>
             <div class="detail-columns">
                 <div class="detail-story">
                     <section class="story-section"><p class="eyebrow">The project</p><h2>Overview</h2><div id="project-overview"></div></section>

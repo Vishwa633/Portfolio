@@ -50,6 +50,7 @@
     const slides = project.gallery || [];
     const gallery = el('project-gallery');
     if (slides.length) {
+        el('detail-hero').classList.add('has-gallery');
         let current = 0;
         const image = el('gallery-image');
         const dialog = el('image-dialog');
