@@ -1131,38 +1131,46 @@ main{
     box-shadow: 0 0 25px rgba(157, 78, 221, 0.4), 0 15px 40px rgba(157, 78, 221, 0.2) !important;
 }
 
-/* Featured cards share the same blue/orange palette as their timeline entries. */
+/* Featured cards match the accent of their timeline entries. */
+#project-interviewloop { --project-accent: 45, 212, 191; --project-accent-dark: #0f766e; }
 #project-churn { --project-accent: 96, 165, 250; --project-accent-dark: #1d4ed8; }
 :is(#project-solar, #project-sharebite) { --project-accent: 251, 146, 60; --project-accent-dark: #c2410c; }
 
+#project-interviewloop,
 #project-churn,
 :is(#project-solar, #project-sharebite) {
     border-color: rgba(var(--project-accent), 0.4);
     box-shadow: 0 0 10px rgba(var(--project-accent), 0.1);
 }
+#project-interviewloop:hover,
 #project-churn:hover,
 :is(#project-solar, #project-sharebite):hover {
     border-color: rgb(var(--project-accent));
     box-shadow: 0 0 15px rgba(var(--project-accent), 0.4);
 }
+#project-interviewloop .project-badge,
 #project-churn .project-badge,
 :is(#project-solar, #project-sharebite) .project-badge,
+#project-interviewloop .tech-tag,
 #project-churn .tech-tag,
 :is(#project-solar, #project-sharebite) .tech-tag {
     color: rgb(var(--project-accent));
     border-color: rgba(var(--project-accent), 0.3);
     background: rgba(var(--project-accent), 0.05);
 }
+#project-interviewloop .project-features i,
 #project-churn .project-features i,
 :is(#project-solar, #project-sharebite) .project-features i {
     color: rgb(var(--project-accent));
 }
+#project-interviewloop .tech-tag:hover,
 #project-churn .tech-tag:hover,
 :is(#project-solar, #project-sharebite) .tech-tag:hover {
     border-color: rgb(var(--project-accent));
     box-shadow: 0 0 10px rgba(var(--project-accent), 0.5);
     background: rgba(var(--project-accent), 0.1);
 }
+#project-interviewloop .demo-link,
 #project-churn .demo-link,
 :is(#project-solar, #project-sharebite) .demo-link {
     background: linear-gradient(135deg, var(--project-accent-dark), var(--project-accent-dark));
@@ -1171,7 +1179,7 @@ main{
 }
 
 /* Distinct accents for the latest timeline projects. */
-.timeline-item:has(#timeline-interviewloop) { --timeline-accent: 157, 78, 221; }
+.timeline-item:has(#timeline-interviewloop) { --timeline-accent: 45, 212, 191; }
 .timeline-item:has(#timeline-churn) { --timeline-accent: 96, 165, 250; }
 .timeline-item:has(:is(#timeline-solar, #timeline-sharebite)) { --timeline-accent: 251, 146, 60; }
 
