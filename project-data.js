@@ -148,14 +148,14 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "gallery": [
       {
-        "src": "assets/projects/churn-assessment.jpg",
-        "title": "Risk assessment interface",
-        "caption": "The ChurnGuard UI collects a customer profile for a model assessment."
+        "src": "assets/projects/churn-risk-assessment.png",
+        "title": "Customer churn risk assessment",
+        "caption": "Customer-profile input and the assessment summary in ChurnGuard AI."
       },
       {
-        "src": "assets/projects/churn-evaluation.png",
-        "title": "Model evaluation",
-        "caption": "Evaluation evidence published with the project repository."
+        "src": "assets/projects/churn-model-performance.png",
+        "title": "Model performance",
+        "caption": "Classification metrics and nested cross-validation comparison."
       }
     ],
     "cover": {
