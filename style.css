@@ -1171,26 +1171,31 @@ main{
 }
 
 /* Distinct accents for the latest timeline projects. */
+.timeline-item:has(#timeline-interviewloop) { --timeline-accent: 157, 78, 221; }
 .timeline-item:has(#timeline-churn) { --timeline-accent: 96, 165, 250; }
 .timeline-item:has(:is(#timeline-solar, #timeline-sharebite)) { --timeline-accent: 251, 146, 60; }
 
+#timeline-interviewloop,
 #timeline-churn,
 :is(#timeline-solar, #timeline-sharebite) {
     border-color: rgba(var(--timeline-accent), 0.45);
     background: linear-gradient(135deg, rgba(var(--timeline-accent), 0.08), rgba(255, 255, 255, 0.015));
 }
 
+#timeline-interviewloop .timeline-date,
 #timeline-churn .timeline-date,
 :is(#timeline-solar, #timeline-sharebite) .timeline-date {
     color: rgb(var(--timeline-accent));
 }
 
+.timeline-item:has(#timeline-interviewloop) .timeline-dot-glow,
 .timeline-item:has(#timeline-churn) .timeline-dot-glow,
 .timeline-item:has(:is(#timeline-solar, #timeline-sharebite)) .timeline-dot-glow {
     background: rgb(var(--timeline-accent)) !important;
     box-shadow: 0 0 15px rgba(var(--timeline-accent), 0.8) !important;
 }
 
+#timeline-interviewloop:hover,
 #timeline-churn:hover,
 :is(#timeline-solar, #timeline-sharebite):hover {
     transform: translateY(-4px);
