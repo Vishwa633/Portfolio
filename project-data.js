@@ -152,7 +152,12 @@ window.PORTFOLIO_PROJECTS = [
         "title": "Model evaluation",
         "caption": "Evaluation evidence published with the project repository."
       }
-    ]
+    ],
+    "cover": {
+      "src": "assets/churn-cover.jpg",
+      "title": "ChurnGuard AI · Project cover",
+      "caption": "Telecom customer churn prediction and retention intelligence."
+    }
   },
   {
     "id": "solar",
