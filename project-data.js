@@ -383,7 +383,33 @@ window.PORTFOLIO_PROJECTS = [
       "Manage book information, users, authors, and reviews through the relevant workspace.",
       "Record borrowing and returns, with application data persisted in text files."
     ],
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "assets/projects/bookstore-home.png",
+        "title": "Homepage",
+        "caption": "The bookstore landing page and featured reading collection."
+      },
+      {
+        "src": "assets/projects/bookstore-services.png",
+        "title": "Services & footer",
+        "caption": "Service highlights, contact information, and site navigation."
+      },
+      {
+        "src": "assets/projects/bookstore-catalogue.png",
+        "title": "Book catalogue",
+        "caption": "Browse books with catalogue search and title or price sorting."
+      },
+      {
+        "src": "assets/projects/bookstore-collection.png",
+        "title": "Collection & cart actions",
+        "caption": "Book listings with author details, prices, and cart actions."
+      },
+      {
+        "src": "assets/projects/bookstore-reviews.png",
+        "title": "Reader reviews",
+        "caption": "Book ratings and feedback from readers."
+      }
+    ],
     "cover": {
       "src": "assets/bookstore-cover.jpg",
       "title": "Online Bookstore · Project cover",
