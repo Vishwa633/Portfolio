@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Vishwa Nethsara's software projects, interfaces, features, and technology stacks.">
+    <title>Project details | Vishwa Nethsara</title>
+    <link rel="icon" href="assets/vlogo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="project-detail.css?v=20261226-details-1">
+    <script src="project-data.js?v=20261226-details-1" defer></script>
+    <script src="project-detail.js?v=20261226-details-1" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#project-content">Skip to project</a>
+    <header class="detail-header">
+        <a class="brand" href="index.html" aria-label="Vishwa portfolio home"><img src="assets/vlogo.svg" width="36" height="36" alt=""><span>VISHWA</span></a>
+        <a class="back-link" href="index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+    </header>
+    <main id="project-content" class="detail-shell">
+        <p id="page-status" role="status">Loading project…</p>
+        <article id="project-article" hidden>
+            <div class="detail-intro">
+                <p class="eyebrow" id="project-category"></p>
+                <h1 id="project-title"></h1>
+                <p class="detail-lead" id="project-summary"></p>
+                <div class="detail-actions" id="project-actions"></div>
+            </div>
+            <section id="project-gallery" class="gallery" aria-label="Project image gallery" aria-roledescription="carousel" hidden>
+                <div class="gallery-topbar"><span class="eyebrow">A closer look</span><span id="gallery-count" class="gallery-count"></span></div>
+                <div class="gallery-stage" id="gallery-stage" tabindex="0" aria-label="Screenshot viewer. Use left and right arrow keys to browse.">
+                    <img id="gallery-image" alt="" decoding="async">
+                    <button class="gallery-arrow previous" id="gallery-prev" type="button" aria-label="Previous screenshot"><span aria-hidden="true">‹</span></button>
+                    <button class="gallery-arrow next" id="gallery-next" type="button" aria-label="Next screenshot"><span aria-hidden="true">›</span></button>
+                    <button id="gallery-expand" class="expand-button" type="button" aria-label="View screenshot fullscreen"><span aria-hidden="true">⤢</span></button>
+                    <p id="image-error" class="image-error" hidden>This image could not be loaded. Try another screenshot.</p>
+                </div>
+                <div class="gallery-caption" aria-live="polite" aria-atomic="true"><strong id="gallery-title"></strong><p id="gallery-caption"></p></div>
+                <div id="gallery-thumbnails" class="gallery-thumbnails" role="group" aria-label="Choose a screenshot"></div>
+            </section>
+            <div class="detail-columns">
+                <div class="detail-story">
+                    <section class="story-section"><p class="eyebrow">The project</p><h2>Overview</h2><div id="project-overview"></div></section>
+                    <section class="story-section" id="contribution-section" hidden><p class="eyebrow">My work</p><h2>My contribution</h2><p id="project-contribution"></p></section>
+                    <section class="story-section"><p class="eyebrow">Inside the experience</p><h2>Key features</h2><ul id="project-features" class="feature-list"></ul></section>
+                    <section class="story-section"><p class="eyebrow">The journey</p><h2>How it works</h2><ol id="project-steps" class="workflow-list"></ol></section>
+                </div>
+                <aside class="project-aside" aria-label="Project at a glance">
+                    <section class="aside-panel"><p class="eyebrow">At a glance</p><h2>Project focus</h2><p id="project-focus"></p><div class="aside-divider"></div><h2>Built with</h2><ul class="stack-list" id="project-stack"></ul><div class="aside-divider"></div><a class="aside-source" id="project-source" target="_blank" rel="noopener noreferrer">Explore the source <span aria-hidden="true">↗</span></a></section>
+                </aside>
+            </div>
+            <nav class="project-pagination" aria-label="More projects"><a id="previous-project"><span>Previous project</span><strong></strong></a><a id="next-project"><span>Next project</span><strong></strong></a></nav>
+        </article>
+        <noscript><p>Enable JavaScript to view the project details, or <a href="index.html#projects">browse all projects</a>.</p></noscript>
+    </main>
+    <footer class="detail-footer"><span>Designed &amp; built by Vishwa Nethsara</span><a href="index.html#projects">Back to projects ↑</a></footer>
+    <dialog id="image-dialog" aria-label="Fullscreen project screenshot">
+        <div class="fullscreen-toolbar"><span id="fullscreen-title"></span><button id="fullscreen-close" type="button" aria-label="Close fullscreen screenshot">Close <span aria-hidden="true">×</span></button></div>
+        <div class="fullscreen-stage"><button class="gallery-arrow previous" id="fullscreen-prev" type="button" aria-label="Previous screenshot"><span aria-hidden="true">‹</span></button><img id="fullscreen-image" alt=""><button class="gallery-arrow next" id="fullscreen-next" type="button" aria-label="Next screenshot"><span aria-hidden="true">›</span></button></div>
+    </dialog>
+</body>
+</html>
