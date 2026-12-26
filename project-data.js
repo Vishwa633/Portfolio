@@ -383,7 +383,12 @@ window.PORTFOLIO_PROJECTS = [
       "Manage book information, users, authors, and reviews through the relevant workspace.",
       "Record borrowing and returns, with application data persisted in text files."
     ],
-    "gallery": []
+    "gallery": [],
+    "cover": {
+      "src": "assets/bookstore-cover.jpg",
+      "title": "Online Bookstore · Project cover",
+      "caption": "Book browsing, management, and reader feedback."
+    }
   },
   {
     "id": "eduhub",
