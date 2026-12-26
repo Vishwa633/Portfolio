@@ -379,7 +379,12 @@ window.PORTFOLIO_PROJECTS = [
       "Train and tune multiple classification algorithms.",
       "Compare accuracy, precision, recall, F1, and confusion matrices."
     ],
-    "gallery": []
+    "gallery": [],
+    "cover": {
+      "src": "assets/loan-cover.jpg",
+      "title": "Loan Prediction · Project cover",
+      "caption": "Concept artwork for the loan prediction machine learning project."
+    }
   },
   {
     "id": "bookstore",
