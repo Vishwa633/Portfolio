@@ -344,11 +344,52 @@ window.PORTFOLIO_PROJECTS = [
       "Share posts, ask questions, or look up crop and disease information.",
       "Use the supporting community, event, and marketplace features."
     ],
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "assets/projects/agrolink-home.png",
+        "title": "Homepage",
+        "caption": "The AgroLink homepage and agricultural community introduction."
+      },
+      {
+        "src": "assets/projects/agrolink-posts-light.png",
+        "title": "Articles · Light theme",
+        "caption": "Agricultural articles and the community sidebar in light mode."
+      },
+      {
+        "src": "assets/projects/agrolink-posts-dark.png",
+        "title": "Articles · Dark theme",
+        "caption": "Agricultural articles and the community sidebar in dark mode."
+      },
+      {
+        "src": "assets/projects/agrolink-navigation.png",
+        "title": "Navigation",
+        "caption": "The slide-out navigation and community sections."
+      },
+      {
+        "src": "assets/projects/agrolink-register.png",
+        "title": "Registration",
+        "caption": "The account registration interface."
+      },
+      {
+        "src": "assets/projects/agrolink-login.png",
+        "title": "Login",
+        "caption": "The community sign-in interface."
+      },
+      {
+        "src": "assets/projects/agrolink-about.png",
+        "title": "About AgroLink",
+        "caption": "The platform introduction and mission."
+      },
+      {
+        "src": "assets/projects/agrolink-contact.png",
+        "title": "Contact",
+        "caption": "The contact form and agricultural community sidebar."
+      }
+    ],
     "cover": {
-      "src": "assets/agrolink-cover.png",
+      "src": "assets/agrolink-cover.jpg",
       "title": "AgroLink · Project cover",
-      "caption": "The community, vision, and agricultural categories interface."
+      "caption": "Agricultural knowledge platform with community articles and light and dark themes."
     }
   },
   {
