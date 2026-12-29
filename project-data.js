@@ -344,7 +344,12 @@ window.PORTFOLIO_PROJECTS = [
       "Share posts, ask questions, or look up crop and disease information.",
       "Use the supporting community, event, and marketplace features."
     ],
-    "gallery": []
+    "gallery": [],
+    "cover": {
+      "src": "assets/agrolink-cover.png",
+      "title": "AgroLink · Project cover",
+      "caption": "The community, vision, and agricultural categories interface."
+    }
   },
   {
     "id": "loan",
